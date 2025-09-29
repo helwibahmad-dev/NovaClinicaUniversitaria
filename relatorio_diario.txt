@@ -1,0 +1,1 @@
+===== Relatório Diário =====\nTotal de pacientes atendidos: 3\nMédia de idade: 30.0\nPaciente mais idoso: Joana (35 anos, urgente=true)\n============================\n
